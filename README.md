@@ -62,6 +62,6 @@ The code is free to use and change under the [MIT license](LICENSE). See [ASSETS
 
 <div align="center">
 
-Made by [Devansh Singhal](https://github.com/Devansh-Singhal) · If this made someone smile, **[⭐ star the repo](https://github.com/Devansh-Singhal/send-a-spiral)**
+Made by [Devansh Singhal](https://github.com/Devansh-Singhal) · [LinkedIn](https://www.linkedin.com/in/devansh-singhal000/) · If this made someone smile, **[⭐ star the repo](https://github.com/Devansh-Singhal/send-a-spiral)**
 
 </div>
